@@ -6,12 +6,13 @@
 ##准备
 
 + 必要准备：
-++ 科学上网方式（vpn）
-++ git
-++ vs2015，为了编译chromium 必须选择win10sdk 且必须为最新版，如果安装的vs2015版本不够新，可以去微软官网下载win10sdk独立安装包
+
+科学上网方式（vpn）
+git
+vs2015，为了编译chromium 必须选择win10sdk 且必须为最新版，如果安装的vs2015版本不够新，可以去微软官网下载win10sdk独立安装包
 
 + 建议准备
-++ 带ssd的高性能电脑，否则你会体验到什么是卡以及不停的崩溃
+带ssd的高性能电脑，否则你会体验到什么是卡以及不停的崩溃
 
 ##步骤
 + 下载[depot_tools](https://storage.googleapis.com/chrome-infra/depot_tools.zip),解压至任意目录，不能直接拖拽且存放路径不能有空格
