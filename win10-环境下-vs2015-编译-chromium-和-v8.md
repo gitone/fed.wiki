@@ -3,7 +3,7 @@
 
 参考网址 [https://chromium.googlesource.com/chromium/src/+/master/docs/windows_build_instructions.md#Faster-builds](https://chromium.googlesource.com/chromium/src/+/master/docs/windows_build_instructions.md#Faster-builds)
 
-##步骤
+##准备
 
 + 必要准备：
 ++ 科学上网方式（vpn）
@@ -13,6 +13,7 @@
 + 建议准备
 ++ 带ssd的高性能电脑，否则你会体验到什么是卡以及不停的崩溃
 
+##步骤
 + 下载[depot_tools](https://storage.googleapis.com/chrome-infra/depot_tools.zip),解压至任意目录，不能直接拖拽且存放路径不能有空格
 
 + 将depot_tools 解压目录添加至环境变量：追加至path
