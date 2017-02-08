@@ -1,5 +1,5 @@
 ##前言
-身为一个前端，必须对页面的加载渲染机制和js的执行机制有深入的了解，而了解的最好方式莫过于深入浏览器js引擎内部。本文即是深入了解浏览器和js引擎的第一步，编译chromium和v8。目前网上有很多介绍如何编译chromuim和v8的文章，不过大多比较老，不太适合最新版本，因为谷歌的代码管理和编译工具一直在发生变化，由svn到git， 编译则变为ninja。为了让更多的前端可以更顺利的编译它们，特将最新的编译过程分享出来。
+身为一个前端，必须对页面的加载渲染机制和js的执行机制有深入的了解，而了解的最好方式莫过于深入浏览器js引擎内部。本文即是深入了解浏览器和js引擎的第一步，编译chromium和v8。目前网上有很多介绍如何编译chromuim和v8的文章，不过大多比较老，不太适合最新版本，因为谷歌的代码管理和编译工具一直在发生变化，由svn到git， 编译则变为ninja。为了让更多的前端可以更顺利的编译它们，特将最新（2017-2-6）的编译过程分享出来。
 
 参考网址 [https://chromium.googlesource.com/chromium/src/+/master/docs/windows_build_instructions.md#Faster-builds](https://chromium.googlesource.com/chromium/src/+/master/docs/windows_build_instructions.md#Faster-builds)
 
