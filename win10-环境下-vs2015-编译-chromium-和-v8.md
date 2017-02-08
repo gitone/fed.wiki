@@ -17,7 +17,7 @@ vs2015，为了编译chromium 必须选择win10sdk 且必须为最新版，如�
 ##步骤
 + 下载[depot_tools](https://storage.googleapis.com/chrome-infra/depot_tools.zip),解压至任意目录，不能直接拖拽且存放路径不能有空格
 
-+ 将depot_tools 解压目录添加至环境变量：追加至path
++ 将depot_tools 解压目录添加至环境变量（追加至path）
 
 + mkdir chromium && cd chromium 或 mkdir v8 && cd v8
 
